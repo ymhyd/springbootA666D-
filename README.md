@@ -1,5 +1,3 @@
-# springbootA666D-
-springbootA666D 汉服租赁与穿搭分享平台
 ## 源码问题查看主页咨询
 
 ### 一、关键词
